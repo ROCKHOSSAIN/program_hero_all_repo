@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+
+    </style>
+</head>
+<body>
+    <main>
+        <section class="container mx-auto mt-20">
+            <div class="grid grid-cols-3 lg:grid-cols-4">
+                <div class="bg-gray-300 p-10 w-56">
+                    <img class="w-36 h-36" src="images/pngwing 10.png" alt="">
+                    <li class="text-xl mb-3 mt-3">snow white</li>
+                    <p class="">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Vel, eos.</p>
+                    <h6 id="price" class="text-xl mb-3">price: 50 $</h6>
+                    <button class="bg-red-500 p-3 " onclick="handleclick(this)">ADD TO CARD</button>
+                </div>
+                <div class="bg-gray-300 p-10 w-56">
+                    <img class="w-36 h-36" src="images/pngwing 7.png" alt="">
+                    <li class="text-xl mb-3 mt-3">dark white</li>
+                    <p class="">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Vel, eos.</p>
+                    <h6 id="price" class="text-xl mb-3">price: 150 $</h6>
+                    <button class="bg-red-500 p-3 " onclick="handleclick(this)">ADD TO CARD</button>
+                </div>
+                <div class="bg-gray-300 p-10 w-56">
+                    <img class="w-36 h-36" src="images/pngwing 6.png" alt="">
+                    <li class="text-xl mb-3 mt-3">winter fall</li>
+                    <p class="">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Vel, eos.</p>
+                    <h6 id="price" class="text-xl mb-3">price: 20 $</h6>
+                    <button class="bg-red-500 p-3 " onclick="handleclick(this)">ADD TO CARD</button>
+                </div>
+                <div class="mt-36">
+                    <h1 class="text-4xl">Code: Hero</h1><br>
+                    <div class="selected-items " id="selected-items">
+
+                    </div>
+                    <p class="text-3xl">Total:<span id="total">00</span> </p><br>
+                    <p class="text-3xl" id="discount">discount: 10%</p><br>
+
+                    <h4 class="text-4xl" >Grand Total: <span id="Grand">00</span> </h4>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="addcart.js"></script>
+</body>
+</html>

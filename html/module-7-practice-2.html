@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            
+            display: grid;
+            grid-template-columns: 1fr repeat(2,1fr);
+            grid-template-rows:200px 150px 100px;
+            column-gap: 10px;
+            row-gap: 10px;
+            text-align: center;
+            
+        }
+.boxes{
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+
+}
+.boxes1{
+    background-color: #ffdb0e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column-start: 2;
+    grid-column-end: 4
+}
+.boxes2{
+    background-color: rgb(138, 32, 199);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.boxes3{
+    background-color: rgb(109, 100, 100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.item3{
+    grid-column-start: 2;
+    grid-column-end: 
+}
+@media screen and (max-width:576px) {
+    .container{
+        /* display: flex;
+        
+        flex-direction: column; */
+        display: grid;
+        grid-template-rows: 100px 200px 100px 200px ;
+
+    }
+    .boxes,.boxes1,.boxes2,.boxes3{
+        /* display: grid;
+        grid-template-rows: 100px 200px 100px 200px ; */
+        
+         /* grid-template-rows: 200px; */
+    }
+    
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="boxes">1</div>
+        <div class="boxes1">2</div>
+        <div class="boxes2 item3">3</div>
+        <div class="boxes3 item4">4</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .header-heading{
+        background-color: rgb(177, 177, 51);
+        text-align: center;
+        padding: 20px;
+    }
+    .header-details{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        
+    }
+    .false-section,.true-section{
+        width: 250px;
+        height: 500px;
+        background-color: red;
+        text-align: center;
+    }
+    .true-section{
+        background-color: green;
+    }
+    .heading{
+        padding: 20px;
+        border: 1px solid black;
+        width: 90px;
+        height: 20px;
+        margin:30px 0px 30px 50px;
+        background-color: white;
+        
+    }
+    .description{
+        color: white;
+        font-weight: bolder;
+        line-height: 30px;
+
+}
+.cat{
+    height: 200px;
+    width: 200px;
+    position:absolute;
+    left: 43%;
+    top: 302px;
+    border-radius: 500px 500px 0px 0px;
+background-color: gray;
+padding: 35px;
+}
+.footer-title{
+}
+.footer{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+
+}
+.footer-title{
+font-size: 15px;
+margin-left: 15px;
+}
+.social-links{
+    padding: 10px;
+    border-right: 2px dotted;
+}
+i{
+margin-right: 10px;
+}
+</style>
+<body>
+    <header>
+        <section>
+            <div class="header-section">
+                <h1 class="header-heading">ভুয়া তথ্য খন্ডন</h1>
+            </div>
+            <div class="header-details">
+                <div class="false-section">
+                    <h2 class="heading">ভুয়া</h2>
+                    <p class="description">বিড়ালের লালাতে জীবাণূ <br>থাকে না</p>
+                </div>
+                <div class="true-section">
+                    <h2 class="heading">সঠিক</h2>
+                    <p class="description">বিড়ালের লালাতে জীবাণূ থাকে,আর কখনও কখনও <br> সেটা মানুষকে অসুস্থ <br>করতে পারে।</p>
+                </div>
+            </div>
+            <div class="cat-img">
+                <img class="cat" src="images/cat.png" alt="">
+            </div>
+            <div class="footer">
+                <div class="social-links">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-quora"></i>
+                </div>
+                <h3 class="footer-title">ব্যাঙের ছাতার বিজ্ঞান</h3>
+            </div>
+            
+        </section>
+    </header>
+</body>
+</html>

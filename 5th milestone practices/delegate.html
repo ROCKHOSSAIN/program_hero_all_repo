@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <ul id="list-container">
+            <li class="item">Lorem ipsum dolor sit amet.</li>
+            <li class="item">Expedita delectus minus facere qui.</li>
+            <li class="item">Architecto quidem harum quisquam quod.</li>
+            <li class="item">Iusto repellendus voluptate libero minima?</li>
+            <li class="item">Incidunt facilis placeat quis ducimus?</li>
+            <li class="item">Quibusdam neque nesciunt fugiat unde!</li>
+
+        </ul>
+        <button id = 'btn-add-item'>Add item</button>
+    </section>
+    <script>
+        // 1st way to delete only add items
+        const items = document.getElementsByClassName('item')
+        for(const item of items){
+            item.addEventListener('click',function(event){
+                event.target.parentNode.removeChild(event.target);
+                
+            })
+        }
+
+        
+        document.getElementById('btn-add-item').addEventListener('click',function(){
+            const add = document.getElementById('list-container');
+            const li =document.createElement('li');
+            li.classList.add('item')
+            li.innerText = 'this is a new band'
+            add.appendChild(li);
+        })
+        //2nd way to delete whereever it clicked
+        // document.getElementById('list-container').addEventListener('click',function(){
+        //     // console.log(event.target);
+        //     event.target.parentNode.removeChild(event.target);
+        // })
+        </script>
+</body>
+</html>

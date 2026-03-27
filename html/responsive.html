@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            border: 1px solid black;
+            max-width: 1140px;
+            margin:0 auto;
+        }
+        .image-container{
+            display: flex;
+        }
+        .image-container img{
+            width: 100%;
+        }
+        .image-container div{
+            width: 50%;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                grid-template-columns: repeat(1,1fr);
+            }
+            .image-container{
+                flex-direction: column-reverse;
+            width: 100%;
+            }
+            .image-container div{
+            width: 100%;
+        }
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Resonsive Website</h1>
+        <ol>
+            <li>Viewport meta tag</li>
+            <li>Cs relation</li>
+            <li>high frequency Viewport</li>
+            <li>Viewport</li>
+            <li></li>
+            <li></li>
+            <li></li>
+            
+        </ol>
+    </div>
+    <main>
+        <div class="image-container">
+            <div>        <img src="images/food.jpeg" alt="">
+            </div>
+            <div> <img src="images/tiger.jpg" alt=""></div>
+        </div>
+    </main>
+</body>
+</html>

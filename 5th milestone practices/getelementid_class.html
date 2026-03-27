@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #fruit {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>H1 how are you cat</h1>
+    <ul>
+      <li>Banana</li>
+      <li>Apple</li>
+      <li>MANGO</li>
+      <li>JACK</li>
+    </ul>
+    <ul>
+      <li>pinaapple</li>
+      <li>jambura</li>
+      <li>apple</li>
+      <li>JACK</li>
+    </ul>
+    <h1 id="fruit">I am fine</h1>
+    <ul>
+      <li class="district">sylhet</li>
+      <li class="district">Dhaka</li>
+      <li class="district">Rajshahi</li>
+      <li>chitagong</li>
+    </ul>
+    <script>
+      const properties = document.getElementsByTagName("h1");
+      for (const h1 of properties) {
+        console.log(h1.innerText);
+      }
+     
+      const fruitElement = document.getElementById("fruit");
+      console.log(fruitElement.innerText);
+
+      const districtcollection = document.getElementsByClassName("district");
+      for (const district of districtcollection) {
+        // console.log(district.innerText);
+        console.log(district.innerHTML);
+      }
+    </script>
+  </body>
+</html>

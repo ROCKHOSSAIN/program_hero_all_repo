@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        @media screen and (max-width:574px) {
+            .game-cards,
+            .best-game-collection{
+                flex-direction: column;
+            }
+            
+            .best-game-content p,
+            .game-cards,
+            .best-game-content
+            {
+            width: 100%;
+            text-align: center;
+            margin: 0 auto;
+
+        }
+        
+        .game-btn,
+        .best-game-content h1{
+            margin: 20px 0px;
+        }
+        .best-game-title{
+            margin: 10px 0px;
+
+        }
+        .game-card{
+            margin-bottom: 10px;
+        }
+        
+        }
+        .best-game-collection{
+            max-width: 1440px;
+    min-width: 50px;
+    margin: 50px auto 0;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    background-color: black;
+    
+        }
+        .best-game-content{
+            width: 50%;
+
+        }
+        .game-cards{           
+             width: 50%;
+            display: flex;
+            gap: 20px;
+
+        }
+        .game-card{
+            text-align: center;
+        }
+        .game-card img{
+            width: 100%;
+        }
+        .star{
+            color:#fbaa33;
+        }
+        .best-game-content h5{
+    font-size: 1.2rem;
+    font-family: br;
+    color: #e50914;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+        }
+        .best-game-content p{
+    color: rgba(255, 255, 255, 0.60);
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 18px;
+    width: 60%;
+    line-height: 1.3rem;
+        }
+        .best-game-content h1{
+    font-size: 2.5rem;
+    font-family: bb;
+    color: white;
+    text-transform: uppercase;
+        }
+        .game-btn{
+    padding: 15px 20px;
+    color: white;
+    font-size: 18px;
+    font-family: bb;
+    background: #e50914;
+    border-radius: 50px;
+    border: none;
+        }
+        .game-btn:hover{
+            background: #b32e35;
+
+        }
+        .best-game-title{
+            color: white;
+        }
+        
+        .game-card:hover{
+            background-color: rgba(190, 59, 59, 0.747);
+            box-shadow: 8px 5px 25px gray;
+            border-radius: 5px;
+        }
+        
+       
+       
+    </style>
+</head>
+<body>
+    <section class="best-game-collection">
+        <div class="best-game-content">
+            <h5>TODAY'S</h5>
+            <h1>GAMES COLLECTION</h1>
+            <p>"Prepare for an immersive adventure as you delve into a world of mystery and magic. Unravel ancient secrets, forge powerful alliances, and become a legend in this epic journey"</p>
+            <button class="game-btn">Browse More</button>
+        </div>
+        <div class="game-cards">
+            <div class="game-card">
+                <img src="images/game4.jpg" alt="">
+                <h2 class="best-game-title">Double Dragon</h2>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+            </div>
+            <div class="game-card">
+                <img src="images/game2.jpg" alt="">
+                <h2 class="best-game-title">Battle ground</h2>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+            </div>
+            <div class="game-card">
+                <img src="images/game1.jpg" alt="">
+                <h2 class="best-game-title">Survival Zones</h2>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+                <i class="fa-solid fa-star star"></i>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+    <h1>Exploing Event Bubble</h1>
+    <section id="list-container">
+        <ul id="unorder-list">
+            <li id="item-1">Lorem, ipsum.</li>
+            <li id="item-2">Ratione, similique!</li>
+            <li id="item-3">Molestiae, reprehenderit?</li>
+            <li id="item-4">Quidem, ullam.</li>
+            <li id="item-5">Incidunt, quae.</li>
+            <li id="item-6">Dolores, est.</li>
+        </ul>
+    </section>
+    <script>
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log("item:2 has been clicked!!")
+        })
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log("item:2 second click ")
+            event.stopImmediatePropagation();
+            // event.stopPropagation();
+
+        })
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log("item:2 third click")
+        })
+        document.getElementById('unorder-list').addEventListener('click',function(){
+            console.log("ul clicked!!")
+        })
+        document.getElementById('list-container').addEventListener('click',function(){
+            console.log("list  clicked!!")
+        })
+        document.getElementById('body').addEventListener('click',function(){
+            console.log("body clicked!!")
+        })
+    </script>
+</body>
+</html>

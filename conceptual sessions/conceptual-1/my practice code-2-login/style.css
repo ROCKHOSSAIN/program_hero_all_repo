@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #1D5B79;
+}
+.img-logo{
+    height: 60px;
+    width: 60px;
+    
+}
+.panda{
+    height: 100px;
+    width: 100px;
+    padding: 9px;
+    margin-left: 100px;
+}
+.menu-container>ul{
+    display: flex;
+}
+.item{
+    padding: 20px;
+    margin-right: 20px;
+}
+nav ul>li{
+    list-style: none;
+}
+nav ul>li>a{
+    text-decoration: none;
+    color: rgb(209, 137, 49);
+    font-size: 23px;
+}
+ul>li>a:hover{
+    background-color: #1876a5;
+    /* padding: 20px; */
+}
+.name{
+    word-spacing: 1rem;
+    font-size: 20px;
+    color: rgb(66, 194, 226)
+}
+ul li .dropdown{
+    display:none ;
+    position:absolute;
+    /* background-color: red; */
+    padding: 10px;
+    margin-top: 15px;
+    list-style: none;
+    
+
+    
+}
+ul li:hover>.dropdown{
+    display: block;
+    background-color: #1D5B79;
+    
+}
+ul li  .dropdown a{
+    text-decoration: none;
+    background-color: rgb(21, 88, 15);
+    color: wheat;
+}
+.login-form{
+
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content:  center;
+    
+}
+.details label{
+    display:block;
+    padding: 10px;
+}
+.label-3{
+    margin-right: 20px;
+}
+.form-control{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+}
+.title{
+    text-align: center;
+    padding: 10px;
+    margin-left: 60px;
+}
+form{
+    border: 1px solid black;
+    padding: 70px;
+}
+.forget-pass{
+    opacity: .9;
+     padding: 12px;
+     margin-top: 10px;
+     
+}
+.forget-pass a{
+    text-decoration: none;
+    color: #0d7e4f;
+    pac
+}

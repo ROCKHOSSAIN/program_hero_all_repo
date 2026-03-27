@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.heading-section{
+    display: flex;
+    justify-content:space-evenly;
+    gap: 60px;
+    padding-top:147px;
+}
+.header-description{
+    color: #000;
+font-size: 18px;
+font-weight: 400;
+width: 300px;
+margin-top: 10px;
+line-height: 1.2em;
+
+}
+.team-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    
+}
+.first-team,.second-team,.third-team{
+    display: flex;
+    flex-direction: column;
+    
+}
+.first-member,.second-member,.third-member{
+   height: 400px;
+   margin-top: 10px;
+    
+}
+h1{
+    font-weight: 600;
+    font-size: 18px;
+}
+.rotate-text {
+    transform: rotate(90deg);
+    position: relative;
+    top: -290px;
+    right: -155px;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+  }
+  .second-team{
+    margin-top: 250px;
+  }
+@media screen and (max-width:574px){
+    .team-section{
+display: grid;   
+grid-template-columns: repeat(2,1fr);
+/* display: flex;
+flex-direction: column-reverse; */
+ }
+ .third-team{
+
+ }
+img{
+    width: 100%;
+}
+ .heading-section{
+    flex-direction: column;
+    text-align: center;
+ }
+ .header-description{
+    width: 100%;
+ }
+}

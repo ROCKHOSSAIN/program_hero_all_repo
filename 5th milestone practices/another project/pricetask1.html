@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="text-center">
+    <h1 id="price">Price : 1000</h1>
+    <button id="btnApply" onclick="btnApply(this)" class="btn bg-red-400 px-3 py-3">Apply</button>
+    <h2 >Please Pay: <span id="pay"></span></h2>
+    <script>
+       function btnApply(target){
+            console.log(target.parentNode.childNodes);
+            const price = document.getElementById('price');
+           const catchValue = parseFloat(price.parentElement.childNodes[1].innerText.split(":")[1]);
+           let percentage = 30 
+           const discount =catchValue * (1 - percentage/100);
+            document.getElementById('pay').innerText = discount;
+           console.log(typeof catchValue);
+
+
+        }
+    // document.getElementById('btnApply').addEventListener('click',function(){
+    //     console.log(this.parentNode.childNodes[1]);
+    // })
+    </script>
+</body>
+</html>

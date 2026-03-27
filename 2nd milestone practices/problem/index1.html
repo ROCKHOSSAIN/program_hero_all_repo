@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+    
+.container {
+  position: relative;
+  width: 50%;
+  
+}
+
+.image {
+  opacity: .9;
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.container:hover .image {
+  opacity: 0.7;
+}
+
+.container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+  color: pink;
+  font-size: 25px;
+  padding: 16px 32px;
+}
+.cards{
+    display: flex;
+    max-width: 1400px;
+    min-width: 50px ;
+    margin: 50px auto 0;
+    align-items: center;
+    gap:30px;
+}
+i{
+   
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    background-color: white;
+}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<h2>Opacity with Box</h2>
+<p>Hover over the image to see the effect.</p>
+<div class="cards">
+    <div class="container">
+        <img src="images/Rectangle 7.png" alt="Avatar" class="image" style="width:100%; ">
+        <div class="middle">
+            <i class="fa-solid fa-circle-play"></i>
+          <div class="text">John Doe</div>
+        </div>
+      </div>
+      <div class="container">
+        <img src="images/Rectangle 7.png" alt="Avatar" class="image" style="width:100%; ">
+        <div class="middle">
+            <i class="fa-solid fa-circle-play"></i>
+          <div class="text">John Doe</div>
+        </div>
+      </div>
+      <div class="container">
+        <img src="images/Rectangle 7.png" alt="Avatar" class="image" style="width:100%; ">
+        <div class="middle">
+            <i class="fa-solid fa-circle-play"></i>
+          <div class="text">John Doe</div>
+        </div>
+      </div>
+      <div class="container">
+        <img src="images/Rectangle 7.png" alt="Avatar" class="image" style="width:100%; ">
+        <div class="middle">
+            <i class="fa-solid fa-circle-play"></i>
+          <div class="text">John Doe</div>
+        </div>
+      </div>
+</div>
+
+  
+  
+</body>
+</html>

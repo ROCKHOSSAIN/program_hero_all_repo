@@ -1,0 +1,43 @@
+nav > ul{
+    display:flex;
+}
+nav > ul >li{
+    list-style: none;
+}
+nav > ul > li > a{
+    text-decoration: none;
+    color: black;
+}
+li{
+    padding: 10px;
+    margin-right: 5px;
+    font-size: 20px;
+    
+}
+li:hover{
+    background-color: grey;
+}
+.btn{
+    padding: 10px;
+    margin-top:20px;
+}
+ul li  .dropdown{
+    display: none;
+    position: absolute;
+    padding-left: 10px;
+    list-style: none;
+    
+}
+ul li:hover>.dropdown{
+    display: block;
+
+}
+ul li  .dropdown a{
+    text-decoration: none;
+    background-color: rgb(21, 88, 15);
+    color: wheat;
+}
+i{
+    
+    color: rgb(214, 108, 9);
+}

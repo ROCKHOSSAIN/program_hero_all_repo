@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>H1 how are you cat</h1>
+    <ul>
+        <li>Banana</li>
+        <li>Apple</li>
+        <li>MANGO</li>
+        <li>JACK</li>
+    </ul>
+    <script>
+        const properties = document.getElementsByTagName('h1')
+        for(const h1 of properties){
+            console.log(h1.innerText);
+        }
+        const licollection = document.getElementsByTagName('li')
+        for(const li in licollection){
+            console.log(licollection);
+        }
+    </script>
+</body>
+</html>

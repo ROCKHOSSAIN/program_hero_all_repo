@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+</head>
+<body>
+    <header>
+        <h1 class="text-5xl text-center mt-6">Lets get  <span class="font-bold  text-violet-400">Mooooney!!</span> </h1>
+    </header>
+    <main>
+        <section class="mt-12">
+            <div class="grid grid-cols-3 gap-4 w-9/12 mx-auto  ">
+                <div class="bg-green-400 p-8 rounded-xl">
+                    <h4 class="text-2xl ">Deposit</h4>
+                    <h2  class="text-5xl">$<span id="deposite-total">00</span></h2>
+                </div>
+                <div class="bg-yellow-500 p-8 rounded-xl">
+                    <h4 class="text-2xl ">Withdraw</h4>
+                    <h2  class="text-5xl">$<span id="withdraw-total">00</span></h2>
+                </div>
+                <div class="bg-red-500 p-8 rounded-xl">
+                    <h4 class="text-2xl">Balance</h4>
+                    <h2 class="text-5xl">$<span id="balance-total">1240</span> </h2>
+                </div>
+            </div>
+        </section>
+        <!-- deposite and Withdraw  -->
+        <section class="mt-12">
+            <div class="grid grid-cols-2 gap-4 w-9/12 mx-auto ">
+                <div class="bg-fuchsia-400 p-8 rounded-xl">
+                    <h4 class="text-2xl mb-4 text-white">please Deposit</h4>
+                    <div>
+                        <input id="deposite-feild" class="mb-4 w-9/12 block px-3" type="text" name=""  placeholder="$ Amount you want to deposite">
+                        
+                        <button id="btn-deposite" class=" bg-orange-500 px-8 py-2 rounded-lg text-white font-medium hover:bg-purple-600">Deposite</button>
+                    </div>
+                </div>
+                <div class="bg-sky-400 p-8 rounded-xl">
+                    <h4 class="text-2xl mb-4 text-white">please Withdraw</h4>
+                    <input id="withdraw-field" class="block w-9/12 px-3 mb-4" type="text" placeholder="$Amount you want to withdraw" name="" >
+                    <button id="btn-withdraw" class="bg-orange-500 px-8 py-2 rounded-lg text-white font-medium hover:bg-purple-600">Withdraw</button>
+                    </div>
+                
+            </div>
+        </section>
+
+    </main>
+    <script src="deposite.js"></script>
+    <script src="withdraw.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+div{
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 26px;
+    
+}
+h1{
+    text-decoration: underline;
+
+}
+.one,.three,.four{
+    border: 10px solid tomato;
+    margin: 30px;
+    box-shadow: 10px 20px 15px rgb(50, 87, 50);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 15px;
+
+}
+.two{
+    border: 10px solid rgb(99, 33, 206);
+    margin: 30px;
+    box-shadow: 10px 20px 15px rgb(50, 87, 50);
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 0 20px 0 30px;
+}
+.incident{
+    border: 2px solid red;
+    display: block;
+    height: 200px;
+
+}
+li{
+    display: inline;
+}
+.header{
+    height: 600px;
+    background-image: url('./images/messi.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+
+
+}

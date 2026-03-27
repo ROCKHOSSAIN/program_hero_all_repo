@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Final Dom event handlers</h1>
+    <p id="d-text">Default input text</p>
+    <input type="text" name="" id="input-field">
+    <button id="make-update">Update</button>
+    <br>
+    <br>
+    <h3 id="handler-status">Default text</h3>
+    <button onclick="handle()">Onlick event done!!</button>
+    <button id="event-listener">Onlick event done!!</button>
+    <script>
+        function handle(){
+            const handlerStatus = document.getElementById('handler-status');
+        handlerStatus.innerText = 'Now onclick  is working';
+        }
+
+        // option 2
+        document.getElementById('event-listener').addEventListener('click',function(){ //as there is no name of function so itis said to be anonymous
+            const handlerStatus = document.getElementById('handler-status');
+            handlerStatus.innerText = 'Another second onclick is working!!'
+        })
+
+        //update
+        document.getElementById('make-update').addEventListener('click',function(){
+            const inputField = document.getElementById('input-field');
+            const inputText = inputField.value;
+            const p = document.getElementById('d-text');
+            p.innerText= inputText;
+            inputField.value = ' ';
+            
+        })
+       
+
+    </script>
+</body>
+</html>

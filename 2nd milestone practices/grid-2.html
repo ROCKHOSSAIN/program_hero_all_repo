@@ -1,0 +1,99 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header,.nav,.main,.sidebar,.advertise,.footer{
+            background-color: aquamarine;
+            border: 2px solid tomato;
+            padding: 5px;
+            border-radius: 5px;
+
+        }
+        .header{
+            grid-area: header;
+        }
+        .nav{
+            grid-area: nav;
+        }
+        .main{
+            grid-area: main;
+        }
+        .sidebar{
+            grid-area: sidebar;
+        }
+        .advertise{
+            grid-area: advertise;
+        }
+        .footer{
+            grid-area: footer;
+        }
+        
+        .container{
+            display: grid;
+            grid-template-areas: 
+            "header header header header "
+            "nav main main sidebar"
+            "nav main main advertise"
+            "footer footer footer footer";
+            gap: 20px;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                grid-template-areas: "header"
+                "nav"
+                "main"
+                "sidebar"
+                "advertise"
+                "footer";
+
+            }
+        }
+        @media screen and (min-width:576px) and (max-width:992px){
+            .container{
+                grid-template-areas: 
+                "header header header"
+                "nav nav nav"
+                "sidebar main main"
+                "advertise footer footer";
+            }
+        }
+    </style>
+ </head>
+ <body class="container"> 
+    <header class="header">
+        <h1>The Header</h1>
+    </header>
+    <nav class="nav">
+        <ul>
+            <li><a href=""></a>Nav1</li>
+            <li><a href=""></a>Nav2</li>
+            <li><a href=""></a>Nav3</li>
+        </ul>
+    </nav>
+    <div class="main">
+        <article>
+            <h3>Main Article 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo at non tenetur cumque placeat nobis, numquam velit necessitatibus id deserunt.</p>
+        </article>
+        <article>
+            <h3>Main Article 2</h3>
+            <p>Obcaecati delectus labore, nesciunt aut voluptatem sint veniam autem vero corporis porro laboriosam ullam quae cum, possimus, voluptatibus suscipit ipsum!</p>
+        </article>
+    </div>
+    <aside>
+        <div class="sidebar">
+            <h4>Sidebar</h4>
+
+        </div>
+        <div class="advertise">
+            <h4>Advertise</h4>
+        </div>
+    </aside>
+    <footer class="footer">
+        <h3>The footer</h3>
+    </footer>
+ </body>
+ </html>

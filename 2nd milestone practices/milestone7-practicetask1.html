@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header,.footer{
+            display: flex;
+            gap: 20px;
+        }
+        img{
+            width: 450px;
+            height: 500px;
+        }
+        .description{
+            width: 30%;
+        }
+        @media screen and (max-width:576px) {
+            .header{
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+            
+        }
+        .footer{
+            display: flex;
+                flex-direction: column-reverse;
+                width: 100%;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="images/scene.jpg" alt="">
+            <div class="description">
+                <h1>Why do we use it ?</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate hic nisi unde repellendus officiis fugiat perferendis quae veniam laudantium consectetur. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam officiis asperiores minima cumque explicabo molestias, tenetur totam consequatur maiores laborum, inventore saepe sequi architecto recusandae tempora cupiditate dolore quidem iure. Veritatis asperiores voluptatum voluptate omnis consequatur, eaque sed nisi distinctio provident illum, quam eius doloribus nesciunt ducimus reprehenderit. Est odit totam exercitationem eveniet. Consequuntur laborum ipsa quae incidunt, dolore amet dolorum quia numquam tempora minima optio eius impedit quo corporis voluptatem tempore ducimus ut maxime nihil magnam beatae porro aperiam iusto perferendis. Officiis, impedit culpa nobis explicabo laborum vitae consectetur ipsam? Blanditiis nam amet cum fugit, </p>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="description">
+                <h1>Why do we use it ?</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate hic nisi unde repellendus officiis fugiat perferendis quae veniam laudantium consectetur. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias quo laborum aspernatur dicta veritatis provident corporis earum quos incidunt voluptatum nihil, quam dolorem minus vitae iusto tenetur necessitatibus ipsa ad accusantium quasi totam natus eos aliquam? Mollitia repellat quisquam ducimus exercitationem voluptatem? Unde modi voluptatem repellat est distinctio officiis, architecto nisi id sint expedita consequatur dicta blanditiis, illo itaque cum qui amet alias excepturi quisquam similique. .</p>
+            </div>
+            <img src="images/scene.jpg" alt="">
+            
+        </div>
+        
+    </div>
+</body>
+</html>

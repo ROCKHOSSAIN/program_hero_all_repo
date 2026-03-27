@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edie homepage</title>
+    
+<!-- google font  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- cdn of daisy and tailwind  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.4.0/dist/full.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                clifford: '#da373d',
+              }
+            }
+          }
+        }
+      </script>
+</head>
+<body>
+    <header>
+        <nav>
+
+        </nav>
+    </header>
+    <main class=" container mx-auto">
+        <section class="px-4 lg:px-0">
+            <div class="lg:ml-64 py-4 lg:py-9">
+                <p class="text-sky-400 font-medium mb-3">Unhapy with your website ?</p>
+                <h1 class="font-semibold  text-3xl lg:text-4xl ">
+                    We create beautiful <br>
+                    and fast web services 
+                </h1>
+            </div>
+            
+            <img class=" rounded-md lg:rounded-2xl w-full mx-auto " src="images/heroImage.jpg" alt="">
+        </section>
+        <section class="px-4 lg:px-0 lg:ml-64 py-4 lg:py-9  ">
+            <h1 class="font-semibold  text-3xl lg:text-4xl mb-4">
+                Story ,emotion <br>
+                and purpose
+            </h1>
+            <p class=" mb-3 font-normal text-gray-500">We help transform your ideas into real world <br>application that will outperform your <br> toughest competition and help uou achieve <br> your strategic goals in short period of time</p>
+
+            <p class="mb-3 font-normal text-gray-500">Want us to contact you ?</p>
+           <div class="flex gap-6 lg:gap-2">
+            <input type="email" placeholder="email" class="input input-bordered" /> 
+            <button class="btn btn-info rounded-md">Join</button>
+           </div>
+           
+        </section>
+        <section>
+            <h1 class="font-semibold  text-3xl lg:text-4xl mb-4 text-center">
+                We offer high <br>
+                demand services
+            </h1>
+            <div class="grid grid-cols-1 lg:grid-cols-3 ">
+                <div class="card w-full bg-base-100 shadow-xl">
+               
+                    <div class="card-body items-center  space-y-5">
+                        <span><i class="fa-solid fa-pen text-center  bg-sky-500 text-white p-4 rounded-xl"></i></span> 
+                      <h2 class="card-title font-bold">UI/UX Design</h2>
+                      <p class="text-center">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. At vero  <br> possimus natus id nulla </p>
+                      <div class="card-actions">
+                        <button class="btn btn-active  hover:bg-info hover:text-white active:bg-violet-500">Get started</button>
+                      </div>
+                    </div>
+                  </div>
+                <div class="card w-full bg-base-100 shadow-xl ">
+               
+                    <div class="card-body items-center lg:text-start space-y-5">
+                        <span><i class="fa-solid fa-code text-center bg-green-500 text-white p-4 rounded-xl"></i></span> 
+                      <h2 class="card-title font-bold">Front End</h2>
+                      <p class="text-center">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. At vero  <br> possimus natus id nulla </p>
+                      <div class="card-actions">
+                        <button class="btn btn-active  hover:bg-info hover:text-white active:bg-violet-500">Get started</button>
+                      </div>
+                    </div>
+                  </div>
+                <div class="card w-full bg-base-100 shadow-xl ">
+               
+                    <div class="card-body items-center lg:text-start space-y-5">
+                        <span><i class="fa-solid fa-bars text-center btn-error text-white p-4 rounded-xl"></i></span> 
+                      <h2 class="card-title font-bold ">Back End</h2>
+                      <p class="text-center">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. At vero  <br> possimus natus id nulla </p>
+                      <div class="card-actions">
+                        <button class="btn btn-active  hover:bg-info hover:text-white active:bg-violet-500">Get started</button>
+                      </div>
+                    </div>
+                  </div>
+               
+            </div>
+            
+              
+
+              
+            
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

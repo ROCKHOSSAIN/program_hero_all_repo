@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .blogs{
+            display: flex;
+        }
+        .image img{
+            height: 200px;
+            width: 200px;
+        }
+        @media screen and (max-width:576px){
+            .container,.blogs{
+            display: flex;
+            flex-direction: column;  
+            border: 1px solid black; 
+            row-gap: 20px;
+    }
+    button{
+        padding: 10px;
+        background-color: red;
+        display: block;
+    }
+    .image img{
+        width: 450px;
+        height: 300px;
+            
+        }
+    h2{
+        text-align: center;
+
+    }
+    p{
+        text-align: center;
+        width: 90%;
+    }
+    /* .btn{
+        margin-left: 40px;
+        } */
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="blogs">
+            <div class="image">
+                <img src="images/food.jpeg" alt="">
+            </div>
+           <div class="description">
+            <h2>Cake</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque fugiat fuga aperiam iste voluptatibus laborum blanditiis praesentium error assumenda quis.</p>
+            <button>Read More</button>
+           </div>
+            
+        </div>
+        <div class="blogs">
+            <div class="image">
+                <img src="images/fastfood.jpg" alt="">
+            </div>
+           <div class="description">
+            <h2>Cake</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque fugiat fuga aperiam iste voluptatibus laborum blanditiis praesentium error assumenda quis.</p>
+            <div class="btn">
+                <button>Read More</button>
+            </div>
+            
+           </div>
+            
+        </div>
+</body>
+</html>

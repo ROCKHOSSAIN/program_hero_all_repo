@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.container {
+  position: relative;
+  width: 50%;
+  max-width: 1400px;
+    margin: 150px auto 60px;
+}
+
+.image {
+  opacity: 1;
+  display: block;
+  width: 400px;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.container:hover .image {
+  opacity: 0.4;
+  border: 5px solid #F948B2;
+  border-radius: 27px;
+}
+
+.container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+  color: rgb(197, 87, 105);
+  padding: 16px 32px;
+font-size: 20px;
+font-weight: 600;
+}
+.player{
+    font-size: 50px;
+}
+
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+
+<div class="container">
+<div class="card">
+    <img src="assignment-no-2/images/Rectangle 4.png" alt="Avatar" class="image">
+    <div class="middle">
+      <i class="fa-solid fa-circle-play player"></i>    
+      <div class="text">Watch Now</div>
+    </div>
+</div>
+<div class="card">
+    <img src="assignment-no-2/images/Rectangle 4.png" alt="Avatar" class="image">
+    <div class="middle">
+      <i class="fa-solid fa-circle-play player"></i>    
+      <div class="text">Watch Now</div>
+    </div>
+</div>
+<div class="card">
+    <img src="assignment-no-2/images/Rectangle 4.png" alt="Avatar" class="image">
+    <div class="middle">
+      <i class="fa-solid fa-circle-play player"></i>    
+      <div class="text">Watch Now</div>
+    </div>
+</div>
+<div class="card">
+    <img src="assignment-no-2/images/Rectangle 4.png" alt="Avatar" class="image">
+    <div class="middle">
+      <i class="fa-solid fa-circle-play player"></i>    
+      <div class="text">Watch Now</div>
+    </div>
+</div>
+    </div>
+  
+  
+</body>
+</html>

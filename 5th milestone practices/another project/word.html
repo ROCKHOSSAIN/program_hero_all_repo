@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="word.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="container mx-auto mt-20">
+        <div class="bg-sky-400 ">
+            <h1 class="text-center text-6xl text-black">My Text Editor</h1>
+            <div class="border-2 bg-sky-200 border-black flex justify-center items-center gap-40 w-[1000px] mx-auto h-[100px]  mt-5 py-5">
+                
+                <div class="flex gap-10"> 
+                    <button><i class="fa-solid fa-bold"></i></button>
+                    <button><i class="fa-solid fa-italic"></i></button>
+                    <button><i class="fa-solid fa-underline"></i></i></button>
+                </div>
+                <div class="flex gap-10"> 
+                    <button><i class="fa-solid fa-align-left"></i></i></button>
+                    <button><i class="fa-solid fa-align-center"></i></i></button>
+                    <button><i class="fa-solid fa-align-right"></i></i></button>
+                    <button><i class="fa-solid fa-align-justify"></i></button>
+                    
+                </div>
+                <div class="flex gap-10"> 
+                    <button class="font-semibold">16</button>
+                    <button class="font-semibold">aA</button>
+                    <input type="color" id="favcolor" name="favcolor" value="#000">
+
+                </div>
+                
+            </div>
+            <div class="text-area">
+                <textarea  id="textArea" rows="10" cols="100" ></textarea>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

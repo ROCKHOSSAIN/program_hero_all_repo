@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 50px;
+            
+
+        }
+        .item{
+            height: 200px;
+            width: 200px;
+            border:1px solid blue;
+            background-color: burlywood;
+
+        }
+        .container2{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px ;
+        }
+     .boxes{
+        background-color: aquamarine;
+        border-radius: 15px;
+        padding: 20px;
+        
+     }
+     
+     @media screen and (max-width:576px){
+        .container{
+            display: flex;
+            flex-direction: column;
+
+        }
+        .container2{
+            display: flex;
+            flex-wrap: wrap;
+
+        }
+        .boxes{
+            margin-bottom: 30px;
+        }
+     }
+     
+     
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Flexible Flex</h1>
+        <div class="container">
+            <div class="boxes">
+                <h2>First box</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic vel vitae inventore asperiores voluptate neque tempore recusandae atque. Error, fugiat! Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, laborum!
+            </p>
+            </div>
+            <div class="boxes">
+                <h2>First box</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic vel vitae inventore asperiores voluptate neque tempore recusandae atque. Error, fugiat! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, doloribus?</p>
+            </div>
+            
+        </div>
+    </section>
+    <div class="container2">
+        <div class="item">Item - 1</div>
+        <div class="item">Item - 2</div>
+        <div class="item">Item - 3</div>
+        <div class="item">Item - 4</div>
+        <div class="item">Item - 5</div>
+        <div class="item">Item - 6</div>
+        <div class="item">Item - 7</div>
+        <div class="item">Item - 8</div>
+        <div class="item">Item - 9</div>
+        <div class="item">Item - 10</div>
+    </div>
+    
+</body>
+</html>
